@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'announcement.dart'; // 👈 your file import
+import 'announcement.dart';
 
 void main() {
   runApp(const MyApp());

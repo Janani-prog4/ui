@@ -39,7 +39,7 @@ class _AlignedStaticCarouselState extends State<AlignedStaticCarousel> {
       children: [
         // STATIC PARENT CONTAINER
         Container(
-          height: 440,
+          height: 190,
           width: double.infinity,
           margin: const EdgeInsets.all(24),
           decoration: BoxDecoration(
@@ -105,7 +105,7 @@ class _AlignedStaticCarouselState extends State<AlignedStaticCarousel> {
         ),
       ),
       child: Container(
-        padding: const EdgeInsets.all(24),
+        padding: const EdgeInsets.all(0),
         decoration: BoxDecoration(
           gradient: LinearGradient(
             begin: Alignment.bottomCenter,
@@ -127,7 +127,7 @@ class _AlignedStaticCarouselState extends State<AlignedStaticCarousel> {
                   // TOP LEFT: Transparent Announcement Label
                   Container(
                     padding: const EdgeInsets.symmetric(
-                      horizontal: 14,
+                      horizontal: 8,
                       vertical: 8,
                     ),
                     decoration: BoxDecoration(
@@ -147,7 +147,7 @@ class _AlignedStaticCarouselState extends State<AlignedStaticCarousel> {
                   // TOP RIGHT: Status Tag
                   Container(
                     padding: const EdgeInsets.symmetric(
-                      horizontal: 14,
+                      horizontal: 8,
                       vertical: 8,
                     ),
                     decoration: BoxDecoration(
@@ -172,12 +172,12 @@ class _AlignedStaticCarouselState extends State<AlignedStaticCarousel> {
                 data.title,
                 style: const TextStyle(
                   color: Colors.white,
-                  fontSize: 28,
+                  fontSize: 24,
                   fontWeight: FontWeight.bold,
                   height: 1.1,
                 ),
               ),
-              const SizedBox(height: 12),
+              const SizedBox(height: 8),
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 crossAxisAlignment: CrossAxisAlignment.end,
@@ -191,18 +191,24 @@ class _AlignedStaticCarouselState extends State<AlignedStaticCarousel> {
                           style: TextStyle(
                             color: Colors.white.withOpacity(0.9),
                             fontSize: 14,
-                            height: 1.4,
+                            height: 1.5,
                           ),
                           maxLines: 3,
                           overflow: TextOverflow.ellipsis,
                         ),
-                        const SizedBox(height: 12),
-                        Text(
-                          '${data.admin} • ${data.time}',
-                          style: TextStyle(
-                            color: Colors.white.withOpacity(0.6),
-                            fontSize: 12,
-                          ),
+                        const SizedBox(height: 40),
+                        Row(
+                          // Added padding for spacin
+                          children: [
+                            Padding(padding: const EdgeInsets.all(8)),
+                            Text(
+                              '${data.admin} • ${data.time}',
+                              style: TextStyle(
+                                color: Colors.white.withOpacity(0.6),
+                                fontSize: 12,
+                              ),
+                            ),
+                          ],
                         ),
                       ],
                     ),
