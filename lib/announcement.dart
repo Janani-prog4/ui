@@ -43,7 +43,7 @@ class _AlignedStaticCarouselState extends State<AlignedStaticCarousel> {
           width: double.infinity,
           margin: const EdgeInsets.all(24),
           decoration: BoxDecoration(
-            color: Colors.white,
+            color: Colors.transparent,
             borderRadius: BorderRadius.circular(32),
             boxShadow: [
               BoxShadow(
@@ -108,11 +108,31 @@ class _AlignedStaticCarouselState extends State<AlignedStaticCarousel> {
         padding: const EdgeInsets.all(0),
         decoration: BoxDecoration(
           gradient: LinearGradient(
-            begin: Alignment.bottomCenter,
-            end: Alignment.topCenter,
-            colors: [Colors.black.withOpacity(0.8), Colors.transparent],
-            stops: const [0.1, 0.6],
+            begin: Alignment.topCenter,
+            end: Alignment.bottomCenter,
+
+            colors: [
+              Color(0xFF7F1010), // Dark Red
+              Color(0xFFB71C1C), // Primary Red
+              Color(0xFFD84343), // Light Red
+              Color(0xFFFF6B6B), // Soft Red
+            ],
+
+            stops: [0.0, 0.35, 0.7, 1.0],
           ),
+          // gradient: LinearGradient(
+          //   begin: Alignment.topCenter,
+          //   end: Alignment.bottomCenter,
+
+          //   colors: [
+          //     Color(0xFF8E1414),
+          //     Color(0xFFB71C1C),
+          //     Color(0xFFC62828),
+          //     Color(0xFFE57373),
+          //   ],
+
+          //   stops: [0.0, 0.4, 0.75, 1.0],
+          // ),
         ),
         child: Padding(
           padding: const EdgeInsets.all(16.0), // Added padding for the content
@@ -172,7 +192,7 @@ class _AlignedStaticCarouselState extends State<AlignedStaticCarousel> {
                 data.title,
                 style: const TextStyle(
                   color: Colors.white,
-                  fontSize: 24,
+                  fontSize: 14,
                   fontWeight: FontWeight.bold,
                   height: 1.1,
                 ),
@@ -198,13 +218,13 @@ class _AlignedStaticCarouselState extends State<AlignedStaticCarousel> {
                         ),
                         const SizedBox(height: 40),
                         Row(
-                          // Added padding for spacin
+                          // Added padding for spacing
                           children: [
                             Padding(padding: const EdgeInsets.all(8)),
                             Text(
                               '${data.admin} • ${data.time}',
                               style: TextStyle(
-                                color: Colors.white.withOpacity(0.6),
+                                color: Colors.white,
                                 fontSize: 12,
                               ),
                             ),
